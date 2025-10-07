@@ -1,0 +1,6 @@
+projectKey=EXAMENPARCIALHAROLDCANTO
+serverUrl=https://srvapp.netwaresoft.com
+serverVersion=25.3.0.104237
+dashboardUrl=https://srvapp.netwaresoft.com/dashboard?id=EXAMENPARCIALHAROLDCANTO
+ceTaskId=06b55564-62a5-47bb-98d6-85c3674fed6b
+ceTaskUrl=https://srvapp.netwaresoft.com/api/ce/task?id=06b55564-62a5-47bb-98d6-85c3674fed6b
